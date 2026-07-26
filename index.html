@@ -1,0 +1,1981 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Majestic Cleaning Omaha - Top-rated 5.0 star residential and commercial cleaning services in Omaha, NE. Free estimates and same-week availability. Call (402) 707-9759.">
+    <title>Majestic Cleaning Omaha | Premier Residential & Commercial Cleaning Services</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        /* CSS Reset & Variables */
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        :root {
+            --primary-navy: #0F172A;
+            --navy-light: #1E293B;
+            --navy-deep: #0A0F1D;
+            --accent-cyan: #0284C7;
+            --accent-cyan-hover: #0369A1;
+            --accent-cyan-light: #E0F2FE;
+            --accent-sky: #0EA5E9;
+            --bg-white: #FFFFFF;
+            --bg-light: #F8FAFC;
+            --bg-surface: #F1F5F9;
+            --text-dark: #0F172A;
+            --text-muted: #475569;
+            --text-light: #94A3B8;
+            --star-amber: #F59E0B;
+            --border-color: #E2E8F0;
+            --border-hover: #CBD5E1;
+            --radius-sm: 8px;
+            --radius-md: 12px;
+            --radius-lg: 16px;
+            --radius-full: 9999px;
+            --shadow-sm: 0 1px 2px 0 rgba(15, 23, 42, 0.05);
+            --shadow-md: 0 4px 6px -1px rgba(15, 23, 42, 0.08), 0 2px 4px -2px rgba(15, 23, 42, 0.05);
+            --shadow-lg: 0 10px 15px -3px rgba(15, 23, 42, 0.08), 0 4px 6px -4px rgba(15, 23, 42, 0.03);
+            --shadow-xl: 0 20px 25px -5px rgba(15, 23, 42, 0.1), 0 8px 10px -6px rgba(15, 23, 42, 0.04);
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            --font-heading: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+            --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--text-dark);
+            background-color: var(--bg-white);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Typography */
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-heading);
+            color: var(--text-dark);
+            letter-spacing: -0.02em;
+            line-height: 1.25;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        button, input, select, textarea {
+            font-family: inherit;
+            font-size: inherit;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        .section-padding {
+            padding: 5rem 0;
+        }
+
+        @media (max-width: 768px) {
+            .section-padding {
+                padding: 3.5rem 0;
+            }
+        }
+
+        /* Utilities */
+        .text-center { text-align: center; }
+        .text-cyan { color: var(--accent-cyan); }
+        .bg-light { background-color: var(--bg-light); }
+        .bg-surface { background-color: var(--bg-surface); }
+        
+        .section-header {
+            max-width: 720px;
+            margin: 0 auto 3.5rem auto;
+            text-align: center;
+        }
+
+        .section-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.375rem 1rem;
+            background-color: var(--accent-cyan-light);
+            color: var(--accent-cyan-hover);
+            font-weight: 600;
+            font-size: 0.875rem;
+            border-radius: var(--radius-full);
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .section-title {
+            font-size: 2.25rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+        }
+
+        .section-subtitle {
+            font-size: 1.125rem;
+            color: var(--text-muted);
+        }
+
+        @media (max-width: 768px) {
+            .section-title { font-size: 1.75rem; }
+            .section-subtitle { font-size: 1rem; }
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.625rem;
+            padding: 0.875rem 1.75rem;
+            font-weight: 600;
+            font-size: 1rem;
+            border-radius: var(--radius-md);
+            cursor: pointer;
+            transition: var(--transition);
+            border: 2px solid transparent;
+            min-height: 48px;
+            white-space: nowrap;
+        }
+
+        .btn-primary {
+            background-color: var(--accent-cyan);
+            color: var(--bg-white);
+            box-shadow: 0 4px 12px rgba(2, 132, 199, 0.25);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-cyan-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(2, 132, 199, 0.35);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--primary-navy);
+            border-color: var(--primary-navy);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--primary-navy);
+            color: var(--bg-white);
+            transform: translateY(-2px);
+        }
+
+        .btn-white {
+            background-color: var(--bg-white);
+            color: var(--primary-navy);
+        }
+
+        .btn-white:hover {
+            background-color: var(--bg-light);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .btn-full {
+            width: 100%;
+        }
+
+        /* Top Utility Bar */
+        .top-bar {
+            background-color: var(--primary-navy);
+            color: var(--bg-white);
+            font-size: 0.875rem;
+            padding: 0.625rem 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .top-bar-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+        }
+
+        .top-bar-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--bg-surface);
+        }
+
+        .top-bar-item a {
+            color: var(--bg-white);
+            font-weight: 600;
+        }
+
+        .top-bar-item a:hover {
+            color: var(--accent-sky);
+        }
+
+        .stars-pill {
+            color: var(--star-amber);
+            font-weight: 600;
+        }
+
+        @media (max-width: 900px) {
+            .top-bar-inner {
+                justify-content: center;
+                text-align: center;
+            }
+        }
+
+        /* Main Navigation */
+        .site-header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background-color: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-color);
+            transition: var(--transition);
+        }
+
+        .nav-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 80px;
+        }
+
+        .brand-logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-family: var(--font-heading);
+            font-weight: 800;
+            font-size: 1.35rem;
+            color: var(--primary-navy);
+        }
+
+        .brand-icon-wrapper {
+            width: 42px;
+            height: 42px;
+            border-radius: var(--radius-md);
+            background: linear-gradient(135deg, var(--accent-cyan), var(--accent-sky));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--bg-white);
+            box-shadow: 0 4px 10px rgba(2, 132, 199, 0.3);
+        }
+
+        .brand-logo span.omaha-badge {
+            color: var(--accent-cyan);
+            font-weight: 700;
+            font-size: 0.85em;
+            background: var(--accent-cyan-light);
+            padding: 0.15rem 0.5rem;
+            border-radius: var(--radius-sm);
+            margin-left: 0.25rem;
+        }
+
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-link {
+            font-weight: 600;
+            font-size: 0.95rem;
+            color: var(--text-dark);
+            position: relative;
+            padding: 0.5rem 0;
+        }
+
+        .nav-link:hover {
+            color: var(--accent-cyan);
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--accent-cyan);
+            transition: var(--transition);
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .mobile-toggle {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 0.5rem;
+            color: var(--primary-navy);
+        }
+
+        /* Mobile Nav Drawer */
+        .mobile-drawer {
+            position: fixed;
+            top: 0;
+            right: -100%;
+            width: 100%;
+            max-width: 320px;
+            height: 100vh;
+            background-color: var(--bg-white);
+            z-index: 1100;
+            padding: 2rem;
+            box-shadow: -5px 0 25px rgba(0, 0, 0, 0.15);
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .mobile-drawer.active {
+            right: 0;
+        }
+
+        .drawer-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            background: rgba(15, 23, 42, 0.5);
+            backdrop-filter: blur(4px);
+            z-index: 1050;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+        }
+
+        .drawer-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .drawer-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2rem;
+        }
+
+        .drawer-close {
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--text-dark);
+        }
+
+        .mobile-nav-links {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+        }
+
+        .mobile-nav-links a {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            display: block;
+        }
+
+        @media (max-width: 992px) {
+            .nav-menu, .nav-cta {
+                display: none;
+            }
+            .mobile-toggle {
+                display: block;
+            }
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            background: radial-gradient(circle at top right, rgba(224, 242, 254, 0.6), transparent 50%),
+                        linear-gradient(to bottom, var(--bg-white), var(--bg-light));
+            padding: 4rem 0 5rem 0;
+            overflow: hidden;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 3.5rem;
+            align-items: center;
+        }
+
+        .hero-badge-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.375rem 0.875rem;
+            background: var(--bg-white);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-full);
+            font-size: 0.875rem;
+            font-weight: 600;
+            color: var(--primary-navy);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .hero-title {
+            font-size: 3rem;
+            font-weight: 800;
+            color: var(--primary-navy);
+            margin-bottom: 1.25rem;
+            line-height: 1.15;
+        }
+
+        .hero-subtitle {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            margin-bottom: 2rem;
+            max-width: 620px;
+        }
+
+        .hero-cta-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .hero-features {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-weight: 600;
+            font-size: 0.95rem;
+            color: var(--text-dark);
+        }
+
+        .feature-item svg {
+            color: var(--accent-cyan);
+            flex-shrink: 0;
+        }
+
+        /* Hero Visual Element (Right Column) */
+        .hero-visual {
+            position: relative;
+        }
+
+        .hero-card-main {
+            background: var(--bg-white);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 2.25rem;
+            box-shadow: var(--shadow-xl);
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-card-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 1px solid var(--bg-surface);
+            padding-bottom: 1.25rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-card-header-title {
+            font-weight: 700;
+            font-size: 1.125rem;
+        }
+
+        .availability-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.375rem;
+            background-color: rgba(16, 185, 129, 0.1);
+            color: #059669;
+            font-size: 0.8rem;
+            font-weight: 700;
+            padding: 0.25rem 0.625rem;
+            border-radius: var(--radius-full);
+        }
+
+        .pulse-dot {
+            width: 8px;
+            height: 8px;
+            background-color: #059669;
+            border-radius: 50%;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(5, 150, 105, 0.7); }
+            70% { transform: scale(1); box-shadow: 0 0 0 8px rgba(5, 150, 105, 0); }
+            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(5, 150, 105, 0); }
+        }
+
+        .hero-preview-box {
+            background-color: var(--bg-light);
+            border-radius: var(--radius-md);
+            padding: 1.25rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .preview-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 0.75rem;
+            font-size: 0.9rem;
+        }
+
+        .preview-row:last-child {
+            margin-bottom: 0;
+        }
+
+        .preview-label {
+            color: var(--text-muted);
+        }
+
+        .preview-value {
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        .hero-rating-floating {
+            position: absolute;
+            bottom: -1.5rem;
+            left: -1.5rem;
+            background: var(--primary-navy);
+            color: var(--bg-white);
+            padding: 1.25rem 1.5rem;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-lg);
+            z-index: 3;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .hero-rating-num {
+            font-size: 2rem;
+            font-weight: 800;
+            font-family: var(--font-heading);
+            color: var(--star-amber);
+            line-height: 1;
+        }
+
+        .hero-rating-info {
+            font-size: 0.85rem;
+            line-height: 1.3;
+        }
+
+        .hero-rating-stars {
+            color: var(--star-amber);
+            margin-bottom: 0.15rem;
+        }
+
+        @media (max-width: 992px) {
+            .hero-grid {
+                grid-template-columns: 1fr;
+                gap: 2.5rem;
+            }
+            .hero-title {
+                font-size: 2.25rem;
+            }
+            .hero-rating-floating {
+                position: static;
+                margin-top: 1rem;
+            }
+        }
+
+        /* Services Section */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-card {
+            background-color: var(--bg-white);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 2rem;
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .service-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--accent-cyan);
+        }
+
+        .service-icon {
+            width: 56px;
+            height: 56px;
+            background-color: var(--accent-cyan-light);
+            color: var(--accent-cyan);
+            border-radius: var(--radius-md);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .service-title {
+            font-size: 1.35rem;
+            font-weight: 700;
+            margin-bottom: 0.75rem;
+        }
+
+        .service-desc {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+            line-height: 1.5;
+        }
+
+        .service-list {
+            list-style: none;
+            margin-bottom: 2rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .service-list-item {
+            font-size: 0.9rem;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--text-dark);
+        }
+
+        .service-list-item::before {
+            content: '✓';
+            color: var(--accent-cyan);
+            font-weight: bold;
+        }
+
+        .service-card .btn {
+            margin-top: auto;
+            width: 100%;
+        }
+
+        /* About Section */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .about-content-badge {
+            color: var(--accent-cyan);
+            font-weight: 700;
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .about-heading {
+            font-size: 2.25rem;
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+        }
+
+        .about-text {
+            color: var(--text-muted);
+            margin-bottom: 1.25rem;
+            font-size: 1.05rem;
+        }
+
+        .about-highlights {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .about-stat-number {
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--primary-navy);
+            font-family: var(--font-heading);
+        }
+
+        .about-stat-label {
+            font-size: 0.875rem;
+            color: var(--text-muted);
+            font-weight: 500;
+        }
+
+        .about-visual-box {
+            background: linear-gradient(135deg, var(--primary-navy), var(--navy-light));
+            border-radius: var(--radius-lg);
+            padding: 3rem 2.5rem;
+            color: var(--bg-white);
+            position: relative;
+            overflow: hidden;
+            box-shadow: var(--shadow-xl);
+        }
+
+        .about-visual-pattern {
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0.05;
+            background-image: radial-gradient(#ffffff 2px, transparent 2px);
+            background-size: 24px 24px;
+        }
+
+        .about-visual-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .about-quote-icon {
+            color: var(--accent-sky);
+            margin-bottom: 1.5rem;
+            opacity: 0.8;
+        }
+
+        .about-visual-quote {
+            font-size: 1.25rem;
+            font-weight: 600;
+            line-height: 1.6;
+            margin-bottom: 2rem;
+            color: #E2E8F0;
+        }
+
+        .about-location-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.625rem;
+            padding: 0.75rem 1.25rem;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(8px);
+            border-radius: var(--radius-md);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        @media (max-width: 992px) {
+            .about-grid {
+                grid-template-columns: 1fr;
+                gap: 2.5rem;
+            }
+        }
+
+        /* Why Choose Us Section */
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .why-card {
+            background-color: var(--bg-white);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 2rem;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+        }
+
+        .why-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-md);
+            border-color: var(--accent-cyan);
+        }
+
+        .why-number {
+            font-size: 1.75rem;
+            font-weight: 800;
+            color: var(--accent-cyan);
+            font-family: var(--font-heading);
+            margin-bottom: 1rem;
+        }
+
+        .why-title {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 0.75rem;
+        }
+
+        .why-text {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* Gallery Section */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+        }
+
+        @media (max-width: 900px) {
+            .gallery-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            background-color: var(--navy-light);
+            height: 260px;
+            box-shadow: var(--shadow-md);
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 1.5rem;
+            color: var(--bg-white);
+            border: 1px solid var(--border-color);
+        }
+
+        .gallery-bg-visual {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0.35;
+            transition: var(--transition);
+            background-size: cover;
+            background-position: center;
+        }
+
+        .gallery-item:hover .gallery-bg-visual {
+            transform: scale(1.05);
+            opacity: 0.45;
+        }
+
+        .gallery-gradient-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(15, 23, 42, 0.95) 10%, rgba(15, 23, 42, 0.2) 70%);
+            z-index: 1;
+        }
+
+        .gallery-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .gallery-tag {
+            display: inline-block;
+            font-size: 0.75rem;
+            font-weight: 700;
+            color: var(--accent-sky);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 0.35rem;
+        }
+
+        .gallery-title {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--bg-white);
+        }
+
+        /* Custom SVG Visual Backgrounds for Gallery Items */
+        .gbg-1 { background: radial-gradient(circle at 30% 30%, #0284C7, #0F172A); }
+        .gbg-2 { background: radial-gradient(circle at 70% 30%, #0EA5E9, #1E293B); }
+        .gbg-3 { background: radial-gradient(circle at 50% 50%, #38BDF8, #0F172A); }
+        .gbg-4 { background: radial-gradient(circle at 20% 80%, #0284C7, #1E293B); }
+        .gbg-5 { background: radial-gradient(circle at 80% 80%, #0EA5E9, #0F172A); }
+        .gbg-6 { background: radial-gradient(circle at 50% 20%, #38BDF8, #1E293B); }
+
+        /* Service Area Section */
+        .area-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3.5rem;
+            align-items: center;
+        }
+
+        .area-info-card {
+            background-color: var(--bg-white);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 2.5rem;
+            box-shadow: var(--shadow-md);
+        }
+
+        .area-address-box {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            padding: 1.25rem;
+            background-color: var(--bg-light);
+            border-radius: var(--radius-md);
+            margin: 1.5rem 0 2rem 0;
+            border-left: 4px solid var(--accent-cyan);
+        }
+
+        .area-map-frame {
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+            border: 1px solid var(--border-color);
+            height: 420px;
+            width: 100%;
+            background-color: var(--bg-surface);
+        }
+
+        .area-map-frame iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        @media (max-width: 992px) {
+            .area-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+        }
+
+        /* Quote & Contact Section */
+        .quote-section {
+            background-color: var(--bg-light);
+            border-top: 1px solid var(--border-color);
+            position: relative;
+        }
+
+        .quote-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 3.5rem;
+        }
+
+        .quote-card-form {
+            background-color: var(--bg-white);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 2.5rem;
+            box-shadow: var(--shadow-xl);
+        }
+
+        .form-header {
+            margin-bottom: 2rem;
+        }
+
+        .form-header h3 {
+            font-size: 1.5rem;
+            font-weight: 800;
+            margin-bottom: 0.5rem;
+        }
+
+        .form-header p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.25rem;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.375rem;
+        }
+
+        .form-group.full-width {
+            grid-column: span 2;
+        }
+
+        .form-label {
+            font-weight: 600;
+            font-size: 0.875rem;
+            color: var(--text-dark);
+        }
+
+        .form-control {
+            padding: 0.875rem 1rem;
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            font-size: 0.95rem;
+            color: var(--text-dark);
+            background-color: var(--bg-white);
+            transition: var(--transition);
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--accent-cyan);
+            box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.15);
+        }
+
+        textarea.form-control {
+            resize: vertical;
+            min-height: 110px;
+        }
+
+        /* Contact Sidebar Card */
+        .contact-sidebar-card {
+            background: var(--primary-navy);
+            color: var(--bg-white);
+            border-radius: var(--radius-lg);
+            padding: 2.5rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            box-shadow: var(--shadow-xl);
+        }
+
+        .sidebar-title {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--bg-white);
+            margin-bottom: 1.5rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            padding-bottom: 1rem;
+        }
+
+        .contact-info-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .contact-info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+
+        .contact-icon-box {
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: var(--radius-md);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent-sky);
+            flex-shrink: 0;
+        }
+
+        .contact-text-label {
+            font-size: 0.8rem;
+            color: var(--text-light);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .contact-text-value {
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: var(--bg-white);
+        }
+
+        .contact-text-value a:hover {
+            color: var(--accent-sky);
+        }
+
+        .sidebar-trust-box {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: var(--radius-md);
+            padding: 1.25rem;
+            margin-top: 1rem;
+        }
+
+        .sidebar-trust-title {
+            font-size: 0.9rem;
+            font-weight: 700;
+            color: var(--star-amber);
+            margin-bottom: 0.25rem;
+            display: flex;
+            align-items: center;
+            gap: 0.35rem;
+        }
+
+        @media (max-width: 992px) {
+            .quote-grid {
+                grid-template-columns: 1fr;
+            }
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+            .form-group.full-width {
+                grid-column: span 1;
+            }
+        }
+
+        /* Toast Notification */
+        .toast-notification {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            background: var(--primary-navy);
+            color: var(--bg-white);
+            padding: 1rem 1.5rem;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-xl);
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            z-index: 2000;
+            transform: translateY(150%);
+            transition: var(--transition);
+            border-left: 4px solid var(--accent-cyan);
+        }
+
+        .toast-notification.show {
+            transform: translateY(0);
+        }
+
+        /* Footer */
+        .site-footer {
+            background-color: var(--navy-deep);
+            color: var(--text-light);
+            padding: 5rem 0 2rem 0;
+            border-top: 1px solid var(--navy-light);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+            gap: 3rem;
+            margin-bottom: 4rem;
+        }
+
+        .footer-brand {
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+        }
+
+        .footer-logo {
+            font-family: var(--font-heading);
+            font-weight: 800;
+            font-size: 1.4rem;
+            color: var(--bg-white);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .footer-desc {
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .footer-column-title {
+            color: var(--bg-white);
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-links {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.875rem;
+        }
+
+        .footer-links a {
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+
+        .footer-links a:hover {
+            color: var(--accent-sky);
+        }
+
+        .footer-bottom {
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            font-size: 0.875rem;
+        }
+
+        .footer-bottom-links {
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        .footer-bottom-links a:hover {
+            color: var(--accent-sky);
+        }
+
+        @media (max-width: 992px) {
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 2.5rem;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+            .footer-bottom {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+
+        /* Accessibility / Reduced Motion */
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+
+        /* Focus States */
+        :focus-visible {
+            outline: 2px solid var(--accent-cyan);
+            outline-offset: 2px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Utility Top Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="top-bar-item">
+                <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                <span>Serving Omaha, NE & Surrounding Areas | 4206 S 61st St, Omaha, NE 68117</span>
+            </div>
+            <div class="top-bar-item">
+                <span class="stars-pill">★ 5.0 Star Rated (28 Reviews)</span>
+                <span>| Call Today: <a href="tel:4027079759">(402) 707-9759</a></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sticky Main Navigation -->
+    <header class="site-header">
+        <div class="container">
+            <nav class="nav-inner" aria-label="Main Navigation">
+                <a href="#hero" class="brand-logo" aria-label="Majestic Cleaning Omaha Home">
+                    <div class="brand-icon-wrapper">
+                        <svg width="22" height="22" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>
+                    </div>
+                    <span>Majestic Cleaning <span class="omaha-badge">Omaha</span></span>
+                </a>
+
+                <ul class="nav-menu">
+                    <li><a href="#hero" class="nav-link">Home</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#about" class="nav-link">About Us</a></li>
+                    <li><a href="#why-us" class="nav-link">Why Choose Us</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#service-area" class="nav-link">Service Area</a></li>
+                </ul>
+
+                <div class="nav-cta">
+                    <a href="#quote" class="btn btn-primary">Get a Free Quote</a>
+                </div>
+
+                <button class="mobile-toggle" id="mobileMenuBtn" aria-label="Open menu">
+                    <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Nav -->
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+    <div class="mobile-drawer" id="mobileDrawer">
+        <div>
+            <div class="drawer-header">
+                <span class="brand-logo" style="font-size: 1.1rem;">
+                    Majestic Cleaning
+                </span>
+                <button class="drawer-close" id="drawerCloseBtn" aria-label="Close menu">&times;</button>
+            </div>
+            <ul class="mobile-nav-links">
+                <li><a href="#hero" class="mobile-link">Home</a></li>
+                <li><a href="#services" class="mobile-link">Services</a></li>
+                <li><a href="#about" class="mobile-link">About Us</a></li>
+                <li><a href="#why-us" class="mobile-link">Why Choose Us</a></li>
+                <li><a href="#gallery" class="mobile-link">Gallery</a></li>
+                <li><a href="#service-area" class="mobile-link">Service Area</a></li>
+                <li><a href="#quote" class="mobile-link">Get a Free Quote</a></li>
+            </ul>
+        </div>
+        <div>
+            <a href="tel:4027079759" class="btn btn-primary btn-full">
+                <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                Call (402) 707-9759
+            </a>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="container">
+                <div class="hero-grid">
+                    <div>
+                        <div class="hero-badge-row">
+                            <span class="hero-pill">★ 5.0 Rating on Google (28 Reviews)</span>
+                            <span class="hero-pill">Verified Local Business in Omaha</span>
+                            <span class="hero-pill">100% Satisfaction Focused</span>
+                        </div>
+
+                        <h1 class="hero-title">Omaha’s Trusted Choice for Premier Residential & Commercial Cleaning</h1>
+                        
+                        <p class="hero-subtitle">
+                            Experience a spotless, refreshed environment with Omaha's top-rated cleaning specialists. Exceptional quality, thorough attention to detail, and 5-star local service every time.
+                        </p>
+
+                        <div class="hero-cta-group">
+                            <a href="#quote" class="btn btn-primary">Request Your Free Quote</a>
+                            <a href="tel:4027079759" class="btn btn-secondary">
+                                <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                                Call (402) 707-9759
+                            </a>
+                        </div>
+
+                        <div class="hero-features">
+                            <div class="feature-item">
+                                <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+                                Customized Cleaning Plans
+                            </div>
+                            <div class="feature-item">
+                                <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+                                Dependable & Respectful Staff
+                            </div>
+                            <div class="feature-item">
+                                <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+                                Fast, Free Estimates
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="hero-visual">
+                        <div class="hero-card-main">
+                            <div class="hero-card-header">
+                                <span class="hero-card-header-title">Same-Week Cleaning Slots</span>
+                                <span class="availability-badge">
+                                    <span class="pulse-dot"></span> Available
+                                </span>
+                            </div>
+
+                            <div class="hero-preview-box">
+                                <div class="preview-row">
+                                    <span class="preview-label">Service Area</span>
+                                    <span class="preview-value">Omaha Metro Area</span>
+                                </div>
+                                <div class="preview-row">
+                                    <span class="preview-label">Location Base</span>
+                                    <span class="preview-value">4206 S 61st St, Omaha</span>
+                                </div>
+                                <div class="preview-row">
+                                    <span class="preview-label">Estimate Cost</span>
+                                    <span class="preview-value text-cyan">100% Free & Fast</span>
+                                </div>
+                                <div class="preview-row">
+                                    <span class="preview-label">Quality Score</span>
+                                    <span class="preview-value">★★★★★ 5.0 / 5.0</span>
+                                </div>
+                            </div>
+
+                            <a href="#quote" class="btn btn-primary btn-full">
+                                Book Estimate Online
+                            </a>
+                        </div>
+
+                        <div class="hero-rating-floating">
+                            <div class="hero-rating-num">5.0</div>
+                            <div class="hero-rating-info">
+                                <div class="hero-rating-stars">★★★★★</div>
+                                <div>Based on 28 Google Reviews</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="section-padding bg-light">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Our Expertise</span>
+                    <h2 class="section-title">Professional Cleaning Solutions Tailored for You</h2>
+                    <p class="section-subtitle">Whether you need routine home maintenance, a deep seasonal refresh, or commercial janitorial services, Majestic Cleaning Omaha delivers immaculate results.</p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <div class="service-card">
+                        <div>
+                            <div class="service-icon">
+                                <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+                            </div>
+                            <h3 class="service-title">Residential House Cleaning</h3>
+                            <p class="service-desc">Comprehensive dusting, vacuuming, mopping, kitchen sanitization, and bathroom deep-cleans for local homes and apartments.</p>
+                            <ul class="service-list">
+                                <li class="service-list-item">Recurring Maid Services</li>
+                                <li class="service-list-item">Surface Sanitization</li>
+                                <li class="service-list-item">Custom Room Cleaning</li>
+                            </ul>
+                        </div>
+                        <a href="#quote" class="btn btn-secondary">Get House Cleaning Quote</a>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="service-card">
+                        <div>
+                            <div class="service-icon">
+                                <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5m0 0h4m-4 0V11m0 0h4M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+                            </div>
+                            <h3 class="service-title">Commercial & Office Cleaning</h3>
+                            <p class="service-desc">Tailored facility maintenance and janitorial solutions to keep Omaha businesses, offices, and retail spaces professional and hygienic.</p>
+                            <ul class="service-list">
+                                <li class="service-list-item">Flexible After-Hours Schedules</li>
+                                <li class="service-list-item">Desk & Floor Care</li>
+                                <li class="service-list-item">High-Touch Point Disinfection</li>
+                            </ul>
+                        </div>
+                        <a href="#quote" class="btn btn-secondary">Get Commercial Quote</a>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="service-card">
+                        <div>
+                            <div class="service-icon">
+                                <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>
+                            </div>
+                            <h3 class="service-title">Deep Cleaning Services</h3>
+                            <p class="service-desc">An intensive top-to-bottom clean designed to eliminate built-up grime, baseboard dust, and hard-to-reach dirt throughout your property.</p>
+                            <ul class="service-list">
+                                <li class="service-list-item">Baseboards & Trim Detail</li>
+                                <li class="service-list-item">Deep Kitchen & Bath Detail</li>
+                                <li class="service-list-item">Spring / Seasonal Cleaning</li>
+                            </ul>
+                        </div>
+                        <a href="#quote" class="btn btn-secondary">Schedule Deep Clean</a>
+                    </div>
+
+                    <!-- Service 4 -->
+                    <div class="service-card">
+                        <div>
+                            <div class="service-icon">
+                                <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 7a2 2 0 012 2m4 0a6 6 0 01-7.743 5.743L11 17H9v2H7v2H4a1 1 0 01-1-1v-2.586a1 1 0 01.293-.707l5.964-5.964A6 6 0 1121 9z"/></svg>
+                            </div>
+                            <h3 class="service-title">Move-In / Move-Out Cleaning</h3>
+                            <p class="service-desc">Thorough turn cleaning for tenants, homeowners, landlords, and realtors ensuring properties are turnkey spotless and ready.</p>
+                            <ul class="service-list">
+                                <li class="service-list-item">Appliance Interior & Exterior</li>
+                                <li class="service-list-item">Cabinet & Shelf Wipe-Downs</li>
+                                <li class="service-list-item">Complete Turnover Prep</li>
+                            </ul>
+                        </div>
+                        <a href="#quote" class="btn btn-secondary">Request Move Clean</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="section-padding">
+            <div class="container">
+                <div class="about-grid">
+                    <div>
+                        <div class="about-content-badge">Locally Owned & Operated</div>
+                        <h2 class="about-heading">About Majestic Cleaning Omaha</h2>
+                        <p class="about-text">
+                            Majestic Cleaning Omaha is dedicated to bringing reliable, immaculate cleaning services to homes and businesses across Omaha, NE. Conveniently headquartered at <strong>4206 S 61st St, Omaha, NE 68117</strong>, our team focuses on dependable scheduling, thorough work, and clear communication.
+                        </p>
+                        <p class="about-text">
+                            We take genuine pride in earning the trust of our local community. Backed by an outstanding 5.0-star rating across 28 public Google reviews, we continuously raise the bar for local residential and commercial cleaning standards.
+                        </p>
+
+                        <div class="about-highlights">
+                            <div>
+                                <div class="about-stat-number">5.0 ★</div>
+                                <div class="about-stat-label">Google Rating (28 Reviews)</div>
+                            </div>
+                            <div>
+                                <div class="about-stat-number">100%</div>
+                                <div class="about-stat-label">Locally Focused in Omaha</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-visual-box">
+                        <div class="about-visual-pattern"></div>
+                        <div class="about-visual-content">
+                            <div class="about-quote-icon">
+                                <svg width="40" height="40" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+                            </div>
+                            <p class="about-visual-quote">
+                                "Our mission is simple: provide Omaha residents and business owners with crisp, spotless spaces and a hassle-free cleaning experience every single time."
+                            </p>
+                            <div class="about-location-badge">
+                                <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                                <span>4206 S 61st St, Omaha, NE 68117</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section id="why-us" class="section-padding bg-light">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Why Choose Us</span>
+                    <h2 class="section-title">Why Omaha Prefers Majestic Cleaning</h2>
+                    <p class="section-subtitle">We believe in transparent service, meticulous attention to detail, and creating healthy, clean environments for your family or team.</p>
+                </div>
+
+                <div class="why-grid">
+                    <div class="why-card">
+                        <div class="why-number">01</div>
+                        <h3 class="why-title">5-Star Verified Track Record</h3>
+                        <p class="why-text">Rated 5.0 stars across 28 public Google reviews. We treat every home and office with supreme care and respect on every visit.</p>
+                    </div>
+
+                    <div class="why-card">
+                        <div class="why-number">02</div>
+                        <h3 class="why-title">Uncompromising Attention to Detail</h3>
+                        <p class="why-text">We don't cut corners—we clean them. From corners to high-touch surfaces, we ensure a truly majestic finish.</p>
+                    </div>
+
+                    <div class="why-card">
+                        <div class="why-number">03</div>
+                        <h3 class="why-title">Tailored & Flexible Scheduling</h3>
+                        <p class="why-text">Cleaning plans customized specifically around your lifestyle, business hours, and preferred frequency with same-week availability.</p>
+                    </div>
+
+                    <div class="why-card">
+                        <div class="why-number">04</div>
+                        <h3 class="why-title">Reliable Local Professionals</h3>
+                        <p class="why-text">Proudly local to Omaha, NE, offering trustworthy, dependable, and communicative service on every job.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Visual Standards</span>
+                    <h2 class="section-title">Our Cleaning Transformations</h2>
+                    <p class="section-subtitle">Take a look at the immaculate standards we bring to residential and commercial properties across Omaha.</p>
+                </div>
+
+                <div class="gallery-grid">
+                    <!-- Card 1 -->
+                    <div class="gallery-item">
+                        <div class="gallery-bg-visual gbg-1"></div>
+                        <div class="gallery-gradient-overlay"></div>
+                        <div class="gallery-content">
+                            <span class="gallery-tag">Residential</span>
+                            <h3 class="gallery-title">Pristine Kitchen Island & Counters</h3>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="gallery-item">
+                        <div class="gallery-bg-visual gbg-2"></div>
+                        <div class="gallery-gradient-overlay"></div>
+                        <div class="gallery-content">
+                            <span class="gallery-tag">Bathroom Detail</span>
+                            <h3 class="gallery-title">Spotless Fixtures & Glass Sanitization</h3>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="gallery-item">
+                        <div class="gallery-bg-visual gbg-3"></div>
+                        <div class="gallery-gradient-overlay"></div>
+                        <div class="gallery-content">
+                            <span class="gallery-tag">Living Spaces</span>
+                            <h3 class="gallery-title">Freshly Vacuumed & Organized Rooms</h3>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="gallery-item">
+                        <div class="gallery-bg-visual gbg-4"></div>
+                        <div class="gallery-gradient-overlay"></div>
+                        <div class="gallery-content">
+                            <span class="gallery-tag">Commercial</span>
+                            <h3 class="gallery-title">Productive & Clean Office Environments</h3>
+                        </div>
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div class="gallery-item">
+                        <div class="gallery-bg-visual gbg-5"></div>
+                        <div class="gallery-gradient-overlay"></div>
+                        <div class="gallery-content">
+                            <span class="gallery-tag">Deep Cleaning</span>
+                            <h3 class="gallery-title">Detailed Floor & Baseboard Scrubbing</h3>
+                        </div>
+                    </div>
+
+                    <!-- Card 6 -->
+                    <div class="gallery-item">
+                        <div class="gallery-bg-visual gbg-6"></div>
+                        <div class="gallery-gradient-overlay"></div>
+                        <div class="gallery-content">
+                            <span class="gallery-tag">Move-In / Move-Out</span>
+                            <h3 class="gallery-title">Turnkey Spotless Turnover Property</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service Area Section -->
+        <section id="service-area" class="section-padding bg-light">
+            <div class="container">
+                <div class="area-grid">
+                    <div class="area-info-card">
+                        <span class="section-tag">Service Area</span>
+                        <h2 class="section-title" style="text-align: left; margin-bottom: 1rem;">Serving Omaha, NE & Surrounding Communities</h2>
+                        <p style="color: var(--text-muted); font-size: 1rem;">
+                            We are proud to serve residential and commercial clients throughout Omaha and neighboring Metro communities with prompt, reliable scheduling.
+                        </p>
+
+                        <div class="area-address-box">
+                            <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24" style="color: var(--accent-cyan); flex-shrink: 0; margin-top: 2px;"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                            <div>
+                                <strong style="display: block; color: var(--text-dark); margin-bottom: 0.25rem;">Headquarters Location</strong>
+                                <span style="color: var(--text-muted); font-size: 0.95rem;">4206 S 61st St, Omaha, NE 68117</span>
+                            </div>
+                        </div>
+
+                        <ul class="service-list" style="margin-bottom: 1.5rem;">
+                            <li class="service-list-item">Omaha Metro Area Coverage</li>
+                            <li class="service-list-item">Prompt On-Time Arrival</li>
+                            <li class="service-list-item">Easy Local Booking & Free Quotes</li>
+                        </ul>
+
+                        <p style="font-size: 0.95rem; color: var(--text-muted);">
+                            Have questions about coverage in your specific neighborhood? Call us directly at <a href="tel:4027079759" style="color: var(--accent-cyan); font-weight: 700;">(402) 707-9759</a>.
+                        </p>
+                    </div>
+
+                    <div class="area-map-frame">
+                        <iframe 
+                            title="Majestic Cleaning Omaha Location Map"
+                            src="https://maps.google.com/maps?q=4206+S+61st+St,+Omaha,+NE+68117&t=&z=14&ie=UTF8&iwloc=&output=embed"
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quote & Contact Section -->
+        <section id="quote" class="section-padding quote-section">
+            <div class="container">
+                <div class="quote-grid">
+                    <div class="quote-card-form">
+                        <div class="form-header">
+                            <h3>Request Your Free, No-Obligation Estimate</h3>
+                            <p>Fill out the quick form below or call <a href="tel:4027079759" style="color: var(--accent-cyan); font-weight: 600;">(402) 707-9759</a> for immediate assistance.</p>
+                        </div>
+
+                        <form id="quoteForm">
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="fullName" class="form-label">Full Name *</label>
+                                    <input type="text" id="fullName" class="form-control" placeholder="e.g. Sarah Johnson" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="phoneNum" class="form-label">Phone Number *</label>
+                                    <input type="tel" id="phoneNum" class="form-control" placeholder="(402) 000-0000" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="emailAddr" class="form-label">Email Address *</label>
+                                    <input type="email" id="emailAddr" class="form-control" placeholder="name@example.com" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="serviceType" class="form-label">Service Requested *</label>
+                                    <select id="serviceType" class="form-control" required>
+                                        <option value="" disabled selected>Select a Service</option>
+                                        <option value="House Cleaning">Residential House Cleaning</option>
+                                        <option value="Commercial Cleaning">Commercial & Office Cleaning</option>
+                                        <option value="Deep Cleaning">Deep Cleaning Services</option>
+                                        <option value="Move Cleaning">Move-In / Move-Out Cleaning</option>
+                                        <option value="Other">Other Cleaning Needs</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group full-width">
+                                    <label for="propertyAddress" class="form-label">Property Zip Code / Address</label>
+                                    <input type="text" id="propertyAddress" class="form-control" placeholder="e.g. 68117 or Omaha address">
+                                </div>
+
+                                <div class="form-group full-width">
+                                    <label for="projectDetails" class="form-label">Project Details / Special Requests</label>
+                                    <textarea id="projectDetails" class="form-control" placeholder="Tell us about the size of your space, specific cleaning priorities, or preferred timing..."></textarea>
+                                </div>
+
+                                <div class="form-group full-width" style="margin-top: 0.5rem;">
+                                    <button type="submit" class="btn btn-primary btn-full">
+                                        Submit Quote Request
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+
+                    <div class="contact-sidebar-card">
+                        <div>
+                            <h3 class="sidebar-title">Direct Contact</h3>
+                            <div class="contact-info-list">
+                                <div class="contact-info-item">
+                                    <div class="contact-icon-box">
+                                        <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                                    </div>
+                                    <div>
+                                        <div class="contact-text-label">Phone Call & Text</div>
+                                        <div class="contact-text-value"><a href="tel:4027079759">(402) 707-9759</a></div>
+                                    </div>
+                                </div>
+
+                                <div class="contact-info-item">
+                                    <div class="contact-icon-box">
+                                        <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                                    </div>
+                                    <div>
+                                        <div class="contact-text-label">Office Address</div>
+                                        <div class="contact-text-value" style="font-size: 0.95rem;">4206 S 61st St, Omaha, NE 68117</div>
+                                    </div>
+                                </div>
+
+                                <div class="contact-info-item">
+                                    <div class="contact-icon-box">
+                                        <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                                    </div>
+                                    <div>
+                                        <div class="contact-text-label">Scheduling Hours</div>
+                                        <div class="contact-text-value" style="font-size: 0.95rem;">Call (402) 707-9759 for Hours & Appointments</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="sidebar-trust-box">
+                            <div class="sidebar-trust-title">
+                                ★★★★★ 5.0 Star Rating
+                            </div>
+                            <p style="font-size: 0.85rem; color: var(--text-light); margin-top: 0.25rem;">
+                                Verified local favorite based on 28 customer reviews on Google.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <svg width="22" height="22" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>
+                        Majestic Cleaning Omaha
+                    </div>
+                    <p class="footer-desc">
+                        Omaha's premier cleaning service. Delivering flawless residential and commercial cleaning with trust, reliability, and 5-star detail.
+                    </p>
+                    <div style="color: var(--star-amber); font-weight: 600; font-size: 0.9rem;">
+                        ★★★★★ 5.0 Rating on Google (28 Reviews)
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="footer-column-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#why-us">Why Choose Us</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#service-area">Service Area</a></li>
+                        <li><a href="#quote">Get Quote</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-column-title">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#services">Residential House Cleaning</a></li>
+                        <li><a href="#services">Office & Commercial Cleaning</a></li>
+                        <li><a href="#services">Deep Cleaning Services</a></li>
+                        <li><a href="#services">Move-In / Move-Out Cleaning</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-column-title">Contact & Location</h4>
+                    <ul class="footer-links">
+                        <li>📍 4206 S 61st St, Omaha, NE 68117</li>
+                        <li>📞 <a href="tel:4027079759">(402) 707-9759</a></li>
+                        <li style="margin-top: 0.5rem;">
+                            <a href="https://maps.google.com/?cid=6399231153524276470&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en-US&gl=us&source=apiv3" target="_blank" rel="noopener noreferrer" style="color: var(--accent-sky); font-weight: 600;">
+                                View Google Business Profile →
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div>
+                    © 2026 Majestic Cleaning Omaha. All Rights Reserved.
+                </div>
+                <div class="footer-bottom-links">
+                    <a href="#hero">Privacy Policy</a>
+                    <a href="#hero">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification Element -->
+    <div class="toast-notification" id="toastNotif">
+        <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24" style="color: var(--accent-sky);"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+        <span id="toastMsg">Quote request received! We will contact you shortly.</span>
+    </div>
+
+    <!-- JavaScript Logic -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Mobile Menu Elements
+            const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+            const drawerCloseBtn = document.getElementById('drawerCloseBtn');
+            const mobileDrawer = document.getElementById('mobileDrawer');
+            const drawerOverlay = document.getElementById('drawerOverlay');
+            const mobileLinks = document.querySelectorAll('.mobile-link');
+
+            function openDrawer() {
+                mobileDrawer.classList.add('active');
+                drawerOverlay.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
+
+            function closeDrawer() {
+                mobileDrawer.classList.remove('active');
+                drawerOverlay.classList.remove('active');
+                document.body.style.overflow = '';
+            }
+
+            if (mobileMenuBtn) mobileMenuBtn.addEventListener('click', openDrawer);
+            if (drawerCloseBtn) drawerCloseBtn.addEventListener('click', closeDrawer);
+            if (drawerOverlay) drawerOverlay.addEventListener('click', closeDrawer);
+
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', closeDrawer);
+            });
+
+            // Quote Form Interactive Submission
+            const quoteForm = document.getElementById('quoteForm');
+            const toastNotif = document.getElementById('toastNotif');
+
+            if (quoteForm) {
+                quoteForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    const name = document.getElementById('fullName').value;
+                    const phone = document.getElementById('phoneNum').value;
+                    const email = document.getElementById('emailAddr').value;
+                    const service = document.getElementById('serviceType').value;
+
+                    if (name && phone && email && service) {
+                        // Display Toast Notification
+                        toastNotif.classList.add('show');
+                        quoteForm.reset();
+
+                        setTimeout(function() {
+                            toastNotif.classList.remove('show');
+                        }, 5000);
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>
